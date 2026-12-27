@@ -11,14 +11,23 @@ Yatra is a FastAPI-based travel chatbot that helps users plan trips across 40+ I
 ## Tech Stack
 - **Backend:** Python, FastAPI, Pydantic, Regex, Uvicorn
 - **Frontend:** HTML5, CSS3, JavaScript
-
 ## How to Run Locally
-1. Install dependencies:
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/](https://github.com/)<your-username>/<your-yatra-repo-name>.git
+   cd <your-yatra-repo-name>
+   ```
+
+2. **Install dependencies:**
    ```bash
    pip install -r requirements.txt
+   ```
 
-2. Start the server:
+3. **Start the server:**
    ```bash
    uvicorn main:app --reload
    ```
-3. Open `http://127.0.0.1:8000` in your browser.
+
+4. **Open in your browser:**
+   Visit `http://127.0.0.1:8000` (or `http://127.0.0.1:8000/docs` to test the API endpoints).
