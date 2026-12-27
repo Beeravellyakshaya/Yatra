@@ -16,3 +16,9 @@ Yatra is a FastAPI-based travel chatbot that helps users plan trips across 40+ I
 1. Install dependencies:
    ```bash
    pip install -r requirements.txt
+
+2. Start the server:
+   ```bash
+   uvicorn main:app --reload
+   ```
+3. Open `http://127.0.0.1:8000` in your browser.
